@@ -12,7 +12,7 @@ import org.springframework.transaction.annotation.Transactional;
 public class ProductService {
     private ProductRepository repository ;
 
-    private ProductService (ProductRepository repository){
+    public ProductService (ProductRepository repository){
         this.repository = repository;
     }
 
