@@ -206,7 +206,7 @@ class PersistenceSchemaTest {
         Category category = new Category("Clothing", "clothing");
         Category child = new Category("T-Shirts", "t-shirts", category);
         Collection collection = new Collection("Essentials", "essentials");
-        Color color = new Color("Black", "BLACK");
+        Color color = new Color("Black", "#000000");
         Size size = new Size("M", "Medium", 1);
         Material material = new Material("Cotton", "COTTON");
         Product product = new Product(child, "T-Shirt", "t-shirt", Gender.UNISEX);
@@ -408,7 +408,7 @@ class PersistenceSchemaTest {
         baseRow("products", product, "category_id, name, slug, gender, status",
             category, "Product", "product", "UNISEX", "DRAFT");
         baseRow("materials", material, "name, code", "Cotton", "COTTON");
-        baseRow("colors", color, "name, code", "Black", "BLACK");
+        baseRow("colors", color, "name, hex_code", "Black", "#000000");
         baseRow("sizes", size, "code, name, sort_order", "M", "Medium", 1);
         baseRow("product_variants", variant, "product_id, color_id, size_id, sku", product, color, size, "SKU-1");
         return new Catalog(category, product, material, variant);
