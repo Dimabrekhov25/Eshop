@@ -3,6 +3,7 @@ package org.infrastructure.persistence;
 import accounts.User;
 import cart.Cart;
 import catalog.Category;
+import catalog.Color;
 import content.Page;
 import discovery.Review;
 import orders.Order;

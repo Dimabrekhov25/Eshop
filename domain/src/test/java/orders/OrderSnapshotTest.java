@@ -20,7 +20,7 @@ class OrderSnapshotTest {
     void catalogChangesDoNotChangePurchasedNameOrPrice() {
         Product product = new Product(new Category("Clothing", "clothing"),
             "Original name", "original-name", Gender.UNISEX);
-        ProductVariant variant = new ProductVariant(product, new Color("Black", "BLACK"),
+        ProductVariant variant = new ProductVariant(product, new Color("Black", "#000000"),
             new Size("M", "Medium", 1), "TEE-BLACK-M");
         ProductVariantPrice price = new ProductVariantPrice(variant, "EUR", new BigDecimal("50.00"));
         Order order = new Order("ORDER-1", "guest@example.com", "Guest", "+361234567", "HU", "Budapest",

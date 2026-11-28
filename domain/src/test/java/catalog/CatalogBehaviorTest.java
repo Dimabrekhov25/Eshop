@@ -64,6 +64,6 @@ class CatalogBehaviorTest {
     }
 
     private ProductVariant variant() {
-        return new ProductVariant(product(), new Color("Black", "BLACK"), new Size("M", "Medium", 1), "SKU");
+        return new ProductVariant(product(), new Color("Black", "#000000"), new Size("M", "Medium", 1), "SKU");
     }
 }
