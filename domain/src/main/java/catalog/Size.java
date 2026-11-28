@@ -4,15 +4,12 @@ import common.BaseEntity;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
-import jakarta.persistence.UniqueConstraint;
 import lombok.Getter;
 import lombok.Setter;
 
 @Getter
 @Entity
-@Table(name = "sizes", uniqueConstraints = {
-    @UniqueConstraint(name = "uq_sizes_code", columnNames = {"code"})
-})
+@Table(name = "sizes")
 public class Size extends BaseEntity {
 
     @Column(name = "code", nullable = false, length = 64)
