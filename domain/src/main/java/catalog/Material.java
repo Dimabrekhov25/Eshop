@@ -6,7 +6,6 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
-import jakarta.persistence.UniqueConstraint;
 import java.util.ArrayList;
 import java.util.List;
 import lombok.Getter;
@@ -14,9 +13,7 @@ import lombok.Setter;
 
 @Getter
 @Entity
-@Table(name = "materials", uniqueConstraints = {
-    @UniqueConstraint(name = "uq_materials_code", columnNames = {"code"})
-})
+@Table(name = "materials")
 public class Material extends BaseEntity {
 
     @Column(name = "name", nullable = false, length = 200)
